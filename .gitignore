@@ -1,0 +1,9 @@
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db
+*.swp
+
+# Entornos virtuales o dependencias locales
+node_modules/
+venv/
+.env
